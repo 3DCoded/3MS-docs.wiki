@@ -11,7 +11,7 @@ This quickstart guide explains how to install Happy Hare firmware for use with t
 > [!IMPORTANT]
 > 3MS support is currently in a beta state.
 
-## ![#f03c15](../resources/f03c15.png) ![#c5f015](../resources/c5f015.png) ![#1589F0](../resources/1589F0.png) Cloning Happy Hare Repo
+## ![#f03c15](resources/f03c15.png) ![#c5f015](resources/c5f015.png) ![#1589F0](resources/1589F0.png) Cloning Happy Hare Repo
 
 First, download the Happy Hare repository onto your Raspberry Pi using the `git` tool. Log into your Raspberry Pi via SSH (PuTTy on Windows):
 
@@ -31,7 +31,7 @@ git clone https://github.com/moggieuk/Happy-Hare.git
 
 Happy Hare is now downloaded onto your Raspberry Pi. The next step is installing it.
 
-## ![#f03c15](../resources/f03c15.png) ![#c5f015](../resources/c5f015.png) ![#1589F0](../resources/1589F0.png) Running Beta Installer
+## ![#f03c15](resources/f03c15.png) ![#c5f015](resources/c5f015.png) ![#1589F0](resources/1589F0.png) Running Beta Installer
 
 To install Happy Hare firmware, run the following commands on your Raspberry Pi through SSH:
 

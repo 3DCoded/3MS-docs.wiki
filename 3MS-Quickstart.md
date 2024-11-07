@@ -76,11 +76,6 @@ The installer will attempt to locate the serial port of your selected control bo
 
 <img width="577" alt="Screenshot 2024-11-07 at 6 07 30 PM" src="https://github.com/user-attachments/assets/1af43a57-4905-44fa-901b-c4502d877717">
 
----
-
-> [!IMPORTANT]
-> Every other question the installer asks you after this point is **optional** and is not strictly required for a successful 3MS setup. However, most of these options are nice quality-of-life features, so they're worth looking over.
-
 ### 5. LEDs
 
 Choose whether or not you want LEDs enabled for your 3MS.

@@ -2,8 +2,8 @@
 
 **Page Sections:**
 
-- [Cloning Happy Hare Repo](#cloning-happy-hare-repo)
-- [Running Beta Installer](#)
+- [Cloning Happy Hare Repo](#---cloning-happy-hare-repo)
+- [Running Beta Installer](#---running-beta-installer)
 - [Selecting your Configuration](#)
 
 This quickstart guide explains how to install Happy Hare firmware for use with the [3MS](https://github.com/3DCoded/3MS) modular multimaterial system. 

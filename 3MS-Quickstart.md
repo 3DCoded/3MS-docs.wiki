@@ -67,14 +67,14 @@ Next, the installer will ask which controller you are using. If your controller 
 
 The installer will attempt to locate the serial port of your selected control board. If the displayed port is correct, type `y` and press enter. If not, type `n` and press enter.
 
+<img width="577" alt="Screenshot 2024-11-07 at 6 07 30 PM" src="https://github.com/user-attachments/assets/1af43a57-4905-44fa-901b-c4502d877717">
+
 > [!TIP]
 > If you're unsure about the serial port, open a new SSH window, unplug your controller board, and run:
 > ```
 > ls /dev/serial/by-id
 > ```
 > Next, plug in your controller board, and re-run the command. The newly added line is your controller's serial address.
-
-<img width="577" alt="Screenshot 2024-11-07 at 6 07 30 PM" src="https://github.com/user-attachments/assets/1af43a57-4905-44fa-901b-c4502d877717">
 
 ### 5. LEDs
 

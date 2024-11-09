@@ -132,8 +132,11 @@ Once you find your controller's configuration, open its folder. Inside there are
 
 If this is a **NEW** setup:
 
-1. Replace the contents of your `mmu.cfg` with the `mmu.cfg` in the 3MS Github.
-2. Copy the online `mmu_hardware.cfg` and replace your gear section in your local `mmu_hardware.cfg`. 
+1. Copy the online `mmu.cfg`
+2. Delete everything in your local `mmu.cfg` except your `mcu` configuration
+3. Paste below the `mcu` configuration
+4. Copy the online `mmu_hardware.cfg`
+5. Replace your gear section in your local `mmu_hardware.cfg`. 
 
     The `GEAR` section starts with:
 

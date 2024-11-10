@@ -21,7 +21,7 @@ When using any MCU with Klipper, it is important to first flash Klipper firmware
     make menuconfig
     ```
 
-3. Enter your MCU board's firmware settings, as explained later in this page. 
+3. Enter your MCU board's firmware settings, as explained later in this page.
 4. Save (Q)
 5. Run the following command:
 

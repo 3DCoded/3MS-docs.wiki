@@ -41,12 +41,11 @@ When using any MCU with Klipper, it is important to first flash Klipper firmware
 ## ![#f03c15](resources/f03c15.png) ![#c5f015](resources/c5f015.png) ![#1589F0](resources/1589F0.png) Reference of Popular MCU's used for MMU Designs
 
 ### BigTreeTech BTT MMB CAN v1
-#### Pinout
+
 <p align="center"><img src="Mcu-Reference/MMB_CAN_v1.0_Pinout.jpg" alt="MMB_CAN_v1.0_Pinout"></p>
 
-#### Firmware Settings
+[Firmware Guide](https://canbus.esoterical.online/toolhead_flashing/common_hardware/BigTreeTech%20MMB%20CAN%20V1.0/README.html)
 
-<img width="593" alt="Screenshot 2024-11-10 at 4 58 47 PM" src="https://github.com/user-attachments/assets/5fed1f0d-78f2-4daa-8d62-a7953fae885e">
 <br>
 
 <!--
@@ -71,25 +70,24 @@ ERCF v2 Connection Diagram:
 <br>
 
 ### Mellow CAN v1
-#### Pinout
+
 <p align="center"><img src="Mcu-Reference/Mellow_CAN_v1.png" alt="Mellow_CAN_v1"></p>
 
-#### Firmware Settings
-<img width="579" alt="Screenshot 2024-11-10 at 5 05 36 PM" src="https://github.com/user-attachments/assets/6a973e87-40c7-4fac-9ae0-b7f281567c00">
+[Firmware Settings](https://canbus.esoterical.online/toolhead_flashing/common_hardware/Mellow%20Fly%20ERCF/README.html)
 
 
 <br>
 
 ### Mellow CAN v2
+
 <p align="center"><img src="Mcu-Reference/Mellow_CAN_v2.png" alt="Mellow_CAN_v2"></p>
+
+[Firmware Settings](https://canbus.esoterical.online/toolhead_flashing/common_hardware/Mellow%20Fly%20SB2040/README.html)
 
 <br>
 
 ### ERCF Easy Brd v1.1
-#### Pinout
 
 <p align="center"><img src="Mcu-Reference/Easy_Brd_Pcb.jpg" alt="Easy_Brd_Pcb"></p>
-
-#### Firmware Settings
 
 ![flashing](https://github.com/user-attachments/assets/9ae8fd14-87ae-46b5-b367-34ab1c8aaee1)

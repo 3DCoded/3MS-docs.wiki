@@ -10,7 +10,10 @@
 
 ## ![#f03c15](resources/f03c15.png) ![#c5f015](resources/c5f015.png) ![#1589F0](resources/1589F0.png) Flashing Firmware
 
-When using any MCU with Klipper, it is important to first flash Klipper firmware. Follow these steps to flash your MCU with Klipper firmware:
+When using any MCU with Klipper, it is important to first flash Klipper firmware. Follow these steps to flash your MCU with Klipper firmware.
+
+> [!IMPORTANT]
+> For MCU's using CANbus, follow [this guide](https://canbus.esoterical.online/toolhead_flashing.html).
 
 1. SSH (PuTTy) into your Raspberry Pi
 2. Run the following commands:

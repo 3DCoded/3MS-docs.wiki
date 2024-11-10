@@ -41,9 +41,9 @@ When using any MCU with Klipper, it is important to first flash Klipper firmware
 
 ### BigTreeTech BTT MMB CAN v1
 
-<p align="center"><img src="Mcu-Reference/MMB_CAN_v1.0_Pinout.jpg" alt="MMB_CAN_v1.0_Pinout"></p>
+**[Firmware Guide](https://canbus.esoterical.online/toolhead_flashing/common_hardware/BigTreeTech%20MMB%20CAN%20V1.0/README.html)**
 
-[Firmware Guide](https://canbus.esoterical.online/toolhead_flashing/common_hardware/BigTreeTech%20MMB%20CAN%20V1.0/README.html)
+<p align="center"><img src="Mcu-Reference/MMB_CAN_v1.0_Pinout.jpg" alt="MMB_CAN_v1.0_Pinout"></p>
 
 <br>
 
@@ -67,18 +67,17 @@ ERCF v2 Connection Diagram:
 
 ### Mellow CAN v1
 
+**[Firmware Settings](https://canbus.esoterical.online/toolhead_flashing/common_hardware/Mellow%20Fly%20ERCF/README.html)**
+
 <p align="center"><img src="Mcu-Reference/Mellow_CAN_v1.png" alt="Mellow_CAN_v1"></p>
-
-[Firmware Settings](https://canbus.esoterical.online/toolhead_flashing/common_hardware/Mellow%20Fly%20ERCF/README.html)
-
 
 <br>
 
 ### Mellow CAN v2
 
-<p align="center"><img src="Mcu-Reference/Mellow_CAN_v2.png" alt="Mellow_CAN_v2"></p>
+**[Firmware Settings](https://canbus.esoterical.online/toolhead_flashing/common_hardware/Mellow%20Fly%20SB2040/README.html)**
 
-[Firmware Settings](https://canbus.esoterical.online/toolhead_flashing/common_hardware/Mellow%20Fly%20SB2040/README.html)
+<p align="center"><img src="Mcu-Reference/Mellow_CAN_v2.png" alt="Mellow_CAN_v2"></p>
 
 <br>
 

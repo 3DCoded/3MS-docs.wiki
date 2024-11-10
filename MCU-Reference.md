@@ -1,4 +1,4 @@
-#### Page Sections:
+## Page Sections:
 - [Flashing Firmware](#---flashing-firmware)
 - [BigTreeTech BTT MMB CAN v1](#bigtreetech-btt-mmb-can-v1)
 <!-- - [BigTreeTech BTT MMB CAN v2.0](#bigtreetech-btt-mmb-can-v20) -->
@@ -56,11 +56,8 @@ When using any MCU with Klipper, it is important to first flash Klipper firmware
 -->
 
 ### Fysetc ERB v2
-#### Pinout
 
 <p align="center"><img src="Mcu-Reference/ERB_V2_Pinout_White.png" alt="ERB_v2_Pinout_White"></p>
-
-#### Firmware Settings
 
 <img width="695" alt="Screenshot 2024-11-10 at 5 00 22 PM" src="https://github.com/user-attachments/assets/7b0513c7-45eb-4249-bbbf-992ea9c846d5">
 
